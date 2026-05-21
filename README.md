@@ -1,0 +1,1 @@
+# project-02-local-ai-assistant
