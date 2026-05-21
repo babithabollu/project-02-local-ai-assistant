@@ -1,0 +1,27 @@
+# Environment
+.env
+_local/
+
+# Benchmark results (generated; large)
+benchmarks/results/
+
+# Generated reports (optional to commit)
+reports/*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+.venv*/
+venv/
+env/
+
+# pytest cache
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
